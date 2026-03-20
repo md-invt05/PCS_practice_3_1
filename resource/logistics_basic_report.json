@@ -1,0 +1,1 @@
+{"TotalWarehouses": 5, "TotalDrivers": 10, "TotalCargo": 50, "TopRoute": {"route_id": "R006", "cargo_count": 7, "total_weight": 2644}, "TopDriver": {"name": "Иван Петров", "routes_taken": 3}, "LowLoadRoutes": ["R002", "R004", "R005", "R008", "R013"]}

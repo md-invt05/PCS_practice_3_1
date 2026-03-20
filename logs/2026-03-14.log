@@ -1,0 +1,54 @@
+2026-03-14T19:44:43+0300 INFO: Запуск процесса из студии разработки. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:44:46+0300 INFO: Старт робота: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\d52aa145-6f3f-4d72-b97e-6bd157b59c44\relay_16.py
+2026-03-14T19:44:46+0300 ERROR: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\d52aa145-6f3f-4d72-b97e-6bd157b59c44\relay_16.py Ошибка: cannot access local variable 'total_drivers' where it is not associated with a value
+2026-03-14T19:44:46+0300 Окно выполнения: Процесс 1: ERROR:  ["cannot access local variable 'total_drivers' where it is not associated with a value"]
+2026-03-14T19:44:50+0300 ERROR: Завершение выполнения процесса. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:45:08+0300 INFO: Запуск процесса из студии разработки. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:45:09+0300 INFO: Старт робота: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\d65c938a-3107-4dcd-b240-7f85c287f230\relay_16.py
+2026-03-14T19:45:09+0300 ERROR: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\d65c938a-3107-4dcd-b240-7f85c287f230\relay_16.py Ошибка: cannot access local variable 'total_drivers' where it is not associated with a value
+2026-03-14T19:45:10+0300 Окно выполнения: Процесс 1: ERROR:  ["cannot access local variable 'total_drivers' where it is not associated with a value"]
+2026-03-14T19:45:14+0300 ERROR: Завершение выполнения процесса. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:45:54+0300 INFO: Запуск процесса из студии разработки. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:45:55+0300 INFO: Старт робота: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\11475a6e-7377-451e-8d3d-2363dd138623\relay_16.py
+2026-03-14T19:45:55+0300 ERROR: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\11475a6e-7377-451e-8d3d-2363dd138623\relay_16.py Ошибка: name 'total_drivers' is not defined
+2026-03-14T19:45:56+0300 Окно выполнения: Процесс 1: ERROR:  ["name 'total_drivers' is not defined"]
+2026-03-14T19:45:59+0300 ERROR: Завершение выполнения процесса. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:46:21+0300 INFO: Запуск процесса из студии разработки. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:46:22+0300 INFO: Старт робота: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\27b1d4fa-2dcf-4d9a-83e1-8892d2a18fa9\relay_16.py
+2026-03-14T19:46:22+0300 ERROR: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\27b1d4fa-2dcf-4d9a-83e1-8892d2a18fa9\relay_16.py Ошибка: cannot access local variable 'all_cargo' where it is not associated with a value
+2026-03-14T19:46:23+0300 Окно выполнения: Процесс 1: ERROR:  ["cannot access local variable 'all_cargo' where it is not associated with a value"]
+2026-03-14T19:46:26+0300 ERROR: Завершение выполнения процесса. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:47:26+0300 INFO: Запуск процесса из студии разработки. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:47:28+0300 INFO: Старт робота: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\ec5ae0ae-016e-45b1-b8d3-21e3dc39328c\relay_16.py
+2026-03-14T19:47:28+0300 ERROR: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\ec5ae0ae-016e-45b1-b8d3-21e3dc39328c\relay_16.py Ошибка: list indices must be integers or slices, not str
+2026-03-14T19:47:28+0300 Окно выполнения: Процесс 1: ERROR:  ["list indices must be integers or slices, not str"]
+2026-03-14T19:47:33+0300 ERROR: Завершение выполнения процесса. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:47:40+0300 INFO: Запуск процесса из студии разработки. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:47:41+0300 INFO: Старт робота: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\b52fab94-a739-4e3a-bab9-bc940327db97\relay_16.py
+2026-03-14T19:47:41+0300 ERROR: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\b52fab94-a739-4e3a-bab9-bc940327db97\relay_16.py Ошибка: list indices must be integers or slices, not str
+2026-03-14T19:47:42+0300 Окно выполнения: Процесс 1: ERROR:  ["list indices must be integers or slices, not str"]
+2026-03-14T19:47:54+0300 ERROR: Завершение выполнения процесса. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:51:25+0300 INFO: Запуск процесса из студии разработки. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:51:26+0300 INFO: Запуск процесса из студии разработки. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:51:26+0300 INFO: Старт робота: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\52331fc8-752b-4d90-8f2e-5ab9c4e249fa\relay_16.py
+2026-03-14T19:51:26+0300 ERROR: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\52331fc8-752b-4d90-8f2e-5ab9c4e249fa\relay_16.py Ошибка: argument of type 'int' is not iterable
+2026-03-14T19:51:26+0300 Окно выполнения: Процесс 1: ERROR:  ["argument of type 'int' is not iterable"]
+2026-03-14T19:51:27+0300 INFO: Старт робота: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\bbc52e63-ed16-45c3-a8f6-a97081430b8f\relay_16.py
+2026-03-14T19:51:27+0300 ERROR: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\bbc52e63-ed16-45c3-a8f6-a97081430b8f\relay_16.py Ошибка: argument of type 'int' is not iterable
+2026-03-14T19:51:27+0300 Окно выполнения: Процесс 1: ERROR:  ["argument of type 'int' is not iterable"]
+2026-03-14T19:51:29+0300 ERROR: Завершение выполнения процесса. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:51:31+0300 ERROR: Завершение выполнения процесса. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:51:35+0300 INFO: Запуск процесса из студии разработки. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:51:36+0300 INFO: Старт робота: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\e2353c60-ae56-4bd0-8557-ff5b2ac88741\relay_16.py
+2026-03-14T19:51:36+0300 ERROR: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\e2353c60-ae56-4bd0-8557-ff5b2ac88741\relay_16.py Ошибка: argument of type 'int' is not iterable
+2026-03-14T19:51:36+0300 Окно выполнения: Процесс 1: ERROR:  ["argument of type 'int' is not iterable"]
+2026-03-14T19:51:39+0300 ERROR: Завершение выполнения процесса. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:51:43+0300 INFO: Запуск процесса из студии разработки. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:51:44+0300 INFO: Старт робота: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\51b7533f-b02a-4968-a076-a4cf75146141\relay_16.py
+2026-03-14T19:51:44+0300 ERROR: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\51b7533f-b02a-4968-a076-a4cf75146141\relay_16.py Ошибка: argument of type 'int' is not iterable
+2026-03-14T19:51:45+0300 Окно выполнения: Процесс 1: ERROR:  ["argument of type 'int' is not iterable"]
+2026-03-14T19:51:52+0300 ERROR: Завершение выполнения процесса. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:52:47+0300 INFO: Запуск процесса из студии разработки. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
+2026-03-14T19:52:49+0300 INFO: Старт робота: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\fbe2658b-d121-4e62-ae9c-4a4a012845a3\relay_16.py
+2026-03-14T19:53:38+0300 INFO: Завершение работы робота: C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\resource\fbe2658b-d121-4e62-ae9c-4a4a012845a3\relay_16.py
+2026-03-14T19:53:38+0300 INFO: Завершение выполнения процесса. C:\Users\Максим\Desktop\University\PCS_SEM4\PR3_Degtyarev_RPA_Struct_ Problem1_var8\process\Процесс 1.json
